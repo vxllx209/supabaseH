@@ -1,0 +1,26 @@
+# Dependencias
+node_modules
+
+# Build
+dist
+dist-ssr
+*.local
+
+# Variables de entorno con credenciales reales
+.env
+.env.local
+.env.*.local
+
+# Herramientas
+coverage
+.vite
+*.tsbuildinfo
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/*
+!.vscode/extensions.json
+.idea
